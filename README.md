@@ -2,7 +2,7 @@
 
 # Hi, I'm Klaudia 👋
 
-### Software Engineer-to-be · Python backend · AI-powered systems
+### Python Developer · AI-powered systems
 
 <p align="center">
   <a href="https://linkedin.com/in/klaudiabanasiewicz"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
